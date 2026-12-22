@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дарлин — Парикмахерская в Днепре · 20 лет красоты</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--cream:#fdfaf6;--blush:#f7e6e4;--rose:#e86a7a;--rose-dark:#b83b52;--burgundy:#5e1928;--gold:#c99c6e;--ink:#2c1d22;--ink-soft:#7c646b;--line:#eadad6;--font-serif:'Cormorant Garamond',serif;--font-sans:'Jost',sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);color:var(--ink);background:var(--cream);background-image:radial-gradient(circle at 88% 8%,rgba(232,106,122,.12),transparent 36%),radial-gradient(circle at 8% 62%,rgba(201,156,110,.11),transparent 34%);line-height:1.65;overflow-x:hidden}
+.wrap{width:100%;max-width:1200px;margin:auto;padding:0 24px}
+header{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:18px 0;background:rgba(253,250,246,.78);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:all .4s var(--ease)}
+header.scrolled{padding:11px 0;border-bottom-color:var(--line);box-shadow:0 10px 30px rgba(94,25,40,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--burgundy);font-family:var(--font-serif);font-size:1.75rem;font-weight:700;letter-spacing:.4px}
+.logo-mark{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--rose-dark));color:white;display:flex;align-items:center;justify-content:center;font-size:1.05rem;box-shadow:0 6px 18px rgba(184,59,82,.35);transition:transform .5s var(--ease)}
+.logo:hover .logo-mark{transform:rotate(-12deg) scale(1.07)}.logo span{color:var(--rose);font-style:italic}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none}.nav-links a{color:var(--ink-soft);text-decoration:none;font-size:.95rem;position:relative;transition:color .3s}
+.nav-links a:after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:1.5px;background:var(--rose);transition:width .35s var(--ease)}
+.nav-links a:hover{color:var(--burgundy)}.nav-links a:hover:after{width:100%}
+.nav-right{display:flex;align-items:center;gap:12px}.open-pill{display:flex;align-items:center;gap:7px;padding:6px 14px;border-radius:50px;background:#edf7ef;color:#2a7a47;font-size:.8rem;border:1px solid #cfe8d6}
+.dot{width:7px;height:7px;border-radius:50%;background:#2f9e58;animation:blink 1.8s infinite}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 24px;border-radius:50px;border:0;cursor:pointer;text-decoration:none;font-family:var(--font-sans);font-weight:500;font-size:.92rem;transition:all .35s var(--ease)}
+.btn-rose{background:linear-gradient(135deg,var(--rose),var(--rose-dark));color:white;box-shadow:0 8px 22px rgba(184,59,82,.32)}.btn-rose:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(184,59,82,.48)}
+.btn-line{background:transparent;color:var(--burgundy);border:1.5px solid var(--burgundy)}.btn-line:hover{background:var(--burgundy);color:white;transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#a87a4b);color:white}.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,156,110,.45)}
+.burger{display:none;background:none;border:0;font-size:1.35rem;color:var(--burgundy);cursor:pointer}
+.hero{padding:146px 0 86px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:50px;background:var(--blush);color:var(--rose-dark);font-size:.82rem;letter-spacing:.6px;margin-bottom:20px}
+.hero h1{font-family:var(--font-serif);font-size:clamp(2.5rem,5vw,4rem);line-height:1.08;font-weight:700;color:var(--burgundy);margin-bottom:22px}.hero h1 em{font-style:italic;color:var(--rose);font-weight:600}
+.hero p{color:var(--ink-soft);font-size:1.06rem;max-width:510px;margin-bottom:30px}.hero-buttons{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:38px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-top:26px;border-top:1px solid var(--line)}
+.fact h3{font-family:var(--font-serif);font-size:2rem;color:var(--rose-dark);line-height:1;margin-bottom:4px}.fact p{font-size:.82rem;margin:0;color:var(--ink-soft)}
+.hero-visual{position:relative}.oval-frame{width:100%;height:470px;border-radius:240px 240px 26px 26px;overflow:hidden;border:6px solid white;box-shadow:0 30px 60px rgba(94,25,40,.16),0 0 0 1px var(--line);transition:transform .6s var(--ease)}
+.oval-frame:hover{transform:translateY(-6px)}.oval-frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}.oval-frame:hover img{transform:scale(1.06)}
+.float-card{position:absolute;bottom:12px;left:-16px;background:white;border-radius:16px;padding:15px 20px;display:flex;gap:12px;align-items:center;border:1px solid var(--line);box-shadow:0 16px 35px rgba(94,25,40,.14);animation:floaty 4.5s ease-in-out infinite}
+.float-card i{font-size:1.45rem;color:var(--rose)}.float-card strong{display:block;font-family:var(--font-serif);font-size:1.05rem;color:var(--burgundy)}.float-card span{font-size:.78rem;color:var(--ink-soft)}
+section{padding:88px 0;position:relative}.sec-head{text-align:center;max-width:650px;margin:0 auto 54px}
+.sec-kicker{display:inline-flex;align-items:center;gap:10px;color:var(--rose-dark);font-size:.8rem;letter-spacing:2.2px;text-transform:uppercase;margin-bottom:12px}
+.sec-kicker:before,.sec-kicker:after{content:'';width:24px;height:1px;background:var(--gold)}
+.sec-head h2{font-family:var(--font-serif);font-size:clamp(2rem,3.6vw,3rem);font-weight:700;color:var(--burgundy);line-height:1.15;margin-bottom:14px}.sec-head p{color:var(--ink-soft)}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.s-card{background:white;border:1px solid var(--line);border-radius:22px;padding:30px 26px;transition:all .4s var(--ease);position:relative;overflow:hidden}
+.s-card:after{content:'';position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--blush);opacity:.7;transition:transform .5s var(--ease)}
+.s-card:hover{transform:translateY(-8px);border-color:#e6c7c2;box-shadow:0 22px 45px rgba(94,25,40,.09)}.s-card:hover:after{transform:scale(1.5)}
+.s-ico{width:54px;height:54px;border-radius:16px;background:var(--blush);color:var(--rose-dark);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:20px;position:relative;z-index:1;transition:all .4s var(--ease)}
+.s-card:hover .s-ico{background:var(--rose);color:white;transform:rotate(-6deg) scale(1.06)}
+.s-card h3{font-family:var(--font-serif);font-size:1.42rem;color:var(--burgundy);margin-bottom:10px;position:relative;z-index:1}.s-card p{color:var(--ink-soft);font-size:.93rem;margin-bottom:16px;position:relative;z-index:1}
+.s-list{list-style:none;position:relative;z-index:1}.s-list li{font-size:.87rem;color:#5a464b;padding:4px 0;display:flex;gap:8px;align-items:center}.s-list i{color:var(--gold);font-size:.75rem}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:18px}.m-item{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);cursor:pointer}
+.m-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}.m-item:hover img{transform:scale(1.09)}.m-item.tall{grid-row:span 2}.m-item.wide{grid-column:span 2}
+.m-cap{position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(44,29,34,.82));display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:white}
+.m-cap span{color:#f4c9cf;font-size:.74rem;letter-spacing:1.2px;text-transform:uppercase}.m-cap h4{font-family:var(--font-serif);font-size:1.12rem}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}.rev-card{background:white;border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;transition:all .35s var(--ease)}
+.rev-card:hover{transform:translateY(-5px);border-color:#e6c7c2;box-shadow:0 18px 36px rgba(94,25,40,.08)}.rev-card:before{content:'“';position:absolute;top:8px;right:22px;font-family:var(--font-serif);font-size:4.5rem;color:var(--blush);line-height:1}
+.stars{color:var(--gold);font-size:.9rem;margin-bottom:12px}.rev-card p{font-family:var(--font-serif);font-size:1.15rem;color:var(--burgundy);line-height:1.45;margin-bottom:16px}.rev-author{font-size:.85rem;color:var(--ink-soft);font-weight:500}
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:32px;margin-bottom:22px}
+.panel h3{font-family:var(--font-serif);font-size:1.5rem;color:var(--burgundy);margin-bottom:18px;display:flex;align-items:center;gap:10px}.panel h3 i{color:var(--rose)}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.94rem}.hours li:last-child{border:0}
+.hours .d{color:var(--ink-soft)}.hours .t{font-weight:500;color:var(--burgundy)}.hours .holl{color:#b7791f;font-size:.85rem}
+.info-row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.info-row:last-child{border:0}
+.info-ico{width:44px;height:44px;border-radius:50%;background:var(--blush);color:var(--rose-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.info-row small{display:block;color:var(--ink-soft);font-size:.78rem}.info-row strong,.info-row a{color:var(--burgundy);text-decoration:none;font-weight:500;font-size:.98rem}.info-row a:hover{color:var(--rose)}
+.form-group{margin-bottom:14px}.form-group label{display:block;font-size:.82rem;color:var(--ink-soft);margin-bottom:5px}
+.form-control{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:var(--cream);font-family:var(--font-sans);font-size:.93rem;color:var(--ink)}
+.form-control:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(232,106,122,.14)}
+.form-row,.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}.quick{gap:10px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:50px 0 28px;background:#fbf5f1}.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;margin-bottom:34px}
+.f-col p{color:var(--ink-soft);font-size:.92rem;margin-top:12px;max-width:310px}.f-col h4{font-family:var(--font-serif);font-size:1.2rem;color:var(--burgundy);margin-bottom:14px}
+.f-links{list-style:none}.f-links li{margin-bottom:9px}.f-links a{color:var(--ink-soft);text-decoration:none;font-size:.9rem}.f-links a:hover{color:var(--rose);padding-left:4px}
+.f-bottom{padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:var(--ink-soft)}
+.modal{position:fixed;inset:0;background:rgba(44,29,34,.55);backdrop-filter:blur(7px);z-index:2000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:all .3s var(--ease)}
+.modal.active{opacity:1;pointer-events:auto}.modal-box{background:white;border-radius:24px;border:1px solid var(--line);max-width:450px;width:100%;padding:32px;position:relative;transform:scale(.92) translateY(14px);transition:all .3s var(--ease);box-shadow:0 26px 60px rgba(44,29,34,.25)}
+.modal.active .modal-box{transform:scale(1) translateY(0)}.modal-x{position:absolute;top:18px;right:18px;width:36px;height:36px;border-radius:50%;background:var(--cream);border:0;cursor:pointer;color:var(--ink-soft)}
+.modal-ico{width:56px;height:56px;border-radius:50%;background:var(--blush);color:var(--rose-dark);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px}
+.modal-box h3{font-family:var(--font-serif);font-size:1.5rem;color:var(--burgundy);margin-bottom:8px}.modal-box p{color:var(--ink-soft);font-size:.92rem;margin-bottom:18px}
+.num-box{background:var(--cream);border:1px dashed var(--rose);border-radius:14px;padding:16px;text-align:center;margin-bottom:18px}.num-box small{display:block;color:var(--ink-soft);font-size:.74rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:5px}
+.num-box strong{font-family:var(--font-serif);font-size:1.85rem;color:var(--rose-dark)}.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s var(--ease)}.reveal.on{opacity:1;transform:translateY(0)}
+@media(max-width:992px){.hero-grid,.contact-wrap{grid-template-columns:1fr}.hero{padding-top:120px}.oval-frame{height:380px;border-radius:180px 180px 22px 22px}.mosaic{grid-template-columns:repeat(2,1fr)}.f-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.nav-links{position:fixed;top:68px;left:0;width:100%;background:#fdfaf6;flex-direction:column;padding:24px;border-bottom:1px solid var(--line);clip-path:polygon(0 0,100% 0,100% 0,0 0);transition:clip-path .38s var(--ease)}
+.nav-links.open{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.burger{display:block}.open-pill{display:none}.hero-facts{grid-template-columns:1fr 1fr}.float-card{left:8px;bottom:-14px;padding:12px 16px}
+.form-row,.quick,.modal-actions{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr}.mosaic{grid-template-columns:1fr;grid-auto-rows:220px}.m-item.wide,.m-item.tall{grid-column:span 1;grid-row:span 1}section{padding:66px 0}}
+</style>
+</head>
+<body>
+<header id="header"><div class="wrap nav">
+<a href="#home" class="logo"><div class="logo-mark"><i class="fa-solid fa-scissors"></i></div>Дарлин<span>.</span></a>
+<ul class="nav-links" id="navLinks"><li><a href="#home">Главная</a></li><li><a href="#services">Услуги</a></li><li><a href="#gallery">Работы</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#contacts">Контакты</a></li></ul>
+<div class="nav-right"><div class="open-pill"><span class="dot"></span> Открыто до 19:00</div><button class="btn btn-rose" onclick="openCall()"><i class="fa-solid fa-phone"></i> Вызов</button><button class="burger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button></div>
+</div></header>
+<section class="hero" id="home"><div class="wrap hero-grid"><div class="reveal">
+<div class="hero-tag"><i class="fa-solid fa-location-dot"></i> Днепр · ул. Владимира Антоновича, 64</div>
+<h1>Парикмахерская <em>«Дарлин»</em> — 20 лет красоты</h1>
+<p>Стрижки, окрашивание, маникюр, педикюр, наращивание ресниц и брови. Уютная атмосфера, опытные мастера и индивидуальный подход к каждому гостю. Рейтинг 4,3★ (89 отзывов).</p>
+<div class="hero-buttons"><button class="btn btn-rose" onclick="openCall()"><i class="fa-solid fa-phone-volume"></i> Записаться по телефону</button><button class="btn btn-line" onclick="openSms()"><i class="fa-solid fa-comment-sms"></i> Написать SMS</button></div>
+<div class="hero-facts"><div class="fact"><h3>20</h3><p>лет работы в Днепре</p></div><div class="fact"><h3>89</h3><p>отзывов клиентов</p></div><div class="fact"><h3>4,3★</h3><p>рейтинг Google Карт</p></div></div>
+</div><div class="hero-visual reveal"><div class="oval-frame"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85" alt="Парикмахерская Дарлин в Днепре"></div><div class="float-card"><i class="fa-solid fa-heart"></i><div><strong>Уютная атмосфера</strong><span>Чай, кофе и забота о вас</span></div></div></div></div></section>
+<section id="services"><div class="wrap"><div class="sec-head reveal"><span class="sec-kicker">Наши услуги</span><h2>Всё для вашей красоты</h2><p>Полный спектр парикмахерских и бьюти-услуг в одном месте.</p></div><div class="services">
+<div class="s-card reveal"><div class="s-ico"><i class="fa-solid fa-scissors"></i></div><h3>Стрижки и укладки</h3><p>Женские, мужские и детские стрижки любой сложности, вечерние укладки и локоны.</p><ul class="s-list"><li><i class="fa-solid fa-check"></i> Каскад, боб, пикси</li><li><i class="fa-solid fa-check"></i> Укладка на выход</li><li><i class="fa-solid fa-check"></i> Детские стрижки</li></ul></div>
+<div class="s-card reveal"><div class="s-ico"><i class="fa-solid fa-palette"></i></div><h3>Окрашивание волос</h3><p>Однотонное окрашивание, мелирование, балаяж, тонирование и уход после процедур.</p><ul class="s-list"><li><i class="fa-solid fa-check"></i> Премиальные красители</li><li><i class="fa-solid fa-check"></i> Подбор цвета по фото</li><li><i class="fa-solid fa-check"></i> Бережное осветление</li></ul></div>
+<div class="s-card reveal"><div class="s-ico"><i class="fa-solid fa-hand-sparkles"></i></div><h3>Маникюр и педикюр</h3><p>Аппаратный маникюр, покрытие гель-лаком, укрепление, дизайн и уход за руками.</p><ul class="s-list"><li><i class="fa-solid fa-check"></i> Стойкий гель-лак</li><li><i class="fa-solid fa-check"></i> Дизайн и стемпинг</li><li><i class="fa-solid fa-check"></i> Стерильные инструменты</li></ul></div>
+<div class="s-card reveal"><div class="s-ico"><i class="fa-solid fa-eye"></i></div><h3>Ресницы и брови</h3><p>Наращивание ресниц (классика, 2D, 3D, 4D), ламинирование бровей и коррекция.</p><ul class="s-list"><li><i class="fa-solid fa-check"></i> Классика и объёмы</li><li><i class="fa-solid fa-check"></i> Ламинирование бровей</li><li><i class="fa-solid fa-check"></i> Гипоаллергенные материалы</li></ul></div>
+</div></div></section>
+<section id="gallery"><div class="wrap"><div class="sec-head reveal"><span class="sec-kicker">Портфолио</span><h2>Наши работы и салон</h2><p>Живые фото из парикмахерской «Дарлин»: ноготки, причёски, ресницы и уютная обстановка.</p></div><div class="mosaic reveal">
+<div class="m-item tall wide"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80" alt="Маникюр в Дарлин"><div class="m-cap"><span>Маникюр</span><h4>Сочный розовый гель-лак</h4></div></div>
+<div class="m-item"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Салон красоты"><div class="m-cap"><span>Салон</span><h4>Наш уютный зал</h4></div></div>
+<div class="m-item"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Уходовая косметика"><div class="m-cap"><span>Уход</span><h4>Профессиональная косметика</h4></div></div>
+<div class="m-item"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Причёска"><div class="m-cap"><span>Парикмахер</span><h4>Праздничная укладка</h4></div></div>
+<div class="m-item"><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=600&q=80" alt="Наращивание ресниц"><div class="m-cap"><span>Ресницы</span><h4>Объёмное наращивание</h4></div></div>
+</div></div></section>
+<section id="reviews"><div class="wrap"><div class="sec-head reveal"><span class="sec-kicker">Отзывы</span><h2>Нам доверяют 20 лет</h2><p>Средняя оценка 4,3 из 5 на Google Картах.</p></div><div class="reviews">
+<div class="rev-card reveal"><div class="stars">★★★★★</div><p>«Хожу сюда много лет. Мастера внимательные, всегда подскажут, что подойдёт именно мне. Стрижка и цвет — супер!»</p><div class="rev-author">Ольга К. · постоянная клиентка</div></div>
+<div class="rev-card reveal"><div class="stars">★★★★★</div><p>«Делала маникюр и ресницы — очень аккуратно и красиво. Приятно, что можно выпить кофе и расслабиться».</p><div class="rev-author">Анна М. · Днепр</div></div>
+<div class="rev-card reveal"><div class="stars">★★★★☆</div><p>«Удобный график — работают даже в воскресенье. Записалась без ожидания, результатом довольна».</p><div class="rev-author">Виктория С. · клиентка</div></div>
+</div></div></section>
+<section id="contacts"><div class="wrap"><div class="sec-head reveal"><span class="sec-kicker">Контакты</span><h2>Ждём вас в «Дарлин»</h2><p>Работаем ежедневно с 09:00 до 19:00. Приходите и заряжайтесь красотой!</p></div><div class="contact-wrap"><div class="reveal">
+<div class="panel"><h3><i class="fa-regular fa-clock"></i> Часы работы</h3><ul class="hours">
+<li><span class="d">Понедельник</span><span class="t">09:00–19:00</span></li><li><span class="d">Вторник</span><span class="t">09:00–19:00</span></li><li><span class="d">Среда</span><span class="t">09:00–19:00</span></li><li><span class="d">Четверг</span><span class="t">09:00–19:00</span></li><li><span class="d">Пятница</span><span class="t holl">Время может отличаться (праздники)</span></li><li><span class="d">Суббота</span><span class="t">09:00–19:00</span></li><li><span class="d">Воскресенье</span><span class="t">09:00–19:00</span></li></ul></div>
+<div class="panel"><h3><i class="fa-solid fa-map-location-dot"></i> Адрес и связь</h3>
+<div class="info-row"><div class="info-ico"><i class="fa-solid fa-location-dot"></i></div><div><small>Адрес салона</small><strong>вулиця Володимира Антоновича, 64, Дніпро, 49000</strong></div></div>
+<div class="info-row"><div class="info-ico"><i class="fa-solid fa-users"></i></div><div><small>Для кого</small><strong>Женщины, мужчины и дети</strong></div></div>
+<div class="info-row"><div class="info-ico"><i class="fa-solid fa-money-bill-wave"></i></div><div><small>Оплата</small><strong>Наличные</strong></div></div>
+<div class="info-row"><div class="info-ico"><i class="fa-solid fa-phone"></i></div><div><small>Телефон (демо-номер)</small><a href="javascript:void(0)" onclick="openCall()">+380 (67) 391-27-84</a></div></div></div>
+</div><div class="panel reveal"><h3><i class="fa-solid fa-pen-to-square"></i> Записаться онлайн</h3><p style="color:var(--ink-soft);font-size:.92rem;margin-bottom:18px;">Оставьте заявку — перезвоним и подберём удобное время.</p>
+<form onsubmit="submitForm(event)"><div class="form-row"><div class="form-group"><label>Ваше имя</label><input type="text" class="form-control" placeholder="Елена" required></div><div class="form-group"><label>Телефон</label><input type="tel" class="form-control" placeholder="+380 __ ___ __ __" required></div></div>
+<div class="form-group"><label>Какая услуга интересует?</label><select class="form-control"><option>Стрижка и укладка</option><option>Окрашивание волос</option><option>Маникюр / педикюр</option><option>Наращивание ресниц</option><option>Брови / ламинирование</option></select></div>
+<div class="form-group"><label>Комментарий</label><textarea class="form-control" rows="3" placeholder="Удобная дата и время..."></textarea></div>
+<button type="submit" class="btn btn-rose" style="width:100%;"><i class="fa-solid fa-paper-plane"></i> Записаться</button></form>
+<div class="quick"><button class="btn btn-gold" onclick="openCall()"><i class="fa-solid fa-phone"></i> Вызвать</button><button class="btn btn-line" onclick="openSms()"><i class="fa-solid fa-comment-sms"></i> SMS</button></div></div></div></div></section>
+<footer><div class="wrap"><div class="f-grid">
+<div class="f-col"><a href="#home" class="logo"><div class="logo-mark"><i class="fa-solid fa-scissors"></i></div>Дарлин<span>.</span></a><p>Парикмахерская «Дарлин» в Днепре — 20 лет красоты, уюта и профессионального ухода.</p></div>
+<div class="f-col"><h4>Разделы</h4><ul class="f-links"><li><a href="#home">Главная</a></li><li><a href="#services">Услуги</a></li><li><a href="#gallery">Работы</a></li><li><a href="#reviews">Отзывы</a></li></ul></div>
+<div class="f-col"><h4>Контакты</h4><ul class="f-links"><li><a href="javascript:void(0)" onclick="openCall()">+380 (67) 391-27-84</a></li><li><a href="javascript:void(0)" onclick="openSms()">Отправить SMS</a></li><li><a href="#contacts">ул. Владимира Антоновича, 64, Днепр</a></li></ul></div>
+</div><div class="f-bottom"><span>© 2025 Дарлин · Парикмахерская ЧП Кисуркина Н.М. Все права защищены.</span><span>Демо-версия сайта · Номера телефонов временные (для проверки функций)</span></div></div></footer>
+<div class="modal" id="callModal"><div class="modal-box"><button class="modal-x" onclick="closeModal('callModal')"><i class="fa-solid fa-xmark"></i></button><div class="modal-ico"><i class="fa-solid fa-phone-volume"></i></div><h3>Вызов парикмахерской «Дарлин»</h3><p>Нажмите «Позвонить» — откроется набор номера. Для демонстрации сгенерирован случайный номер.</p><div class="num-box"><small>Случайный тестовый номер</small><strong id="callNum">+380 67 391-27-84</strong></div><div class="modal-actions"><a href="tel:+380673912784" id="callLink" class="btn btn-rose"><i class="fa-solid fa-phone"></i> Позвонить</a><button class="btn btn-line" onclick="closeModal('callModal')">Закрыть</button></div></div></div>
+<div class="modal" id="smsModal"><div class="modal-box"><button class="modal-x" onclick="closeModal('smsModal')"><i class="fa-solid fa-xmark"></i></button><div class="modal-ico"><i class="fa-solid fa-comment-sms"></i></div><h3>Отправка SMS</h3><p>Нажмите «Отправить SMS» — откроется приложение сообщений с готовым текстом. Номер случайный (демо).</p><div class="num-box"><small>Случайный номер для SMS</small><strong id="smsNum">+380 67 391-27-84</strong></div><div class="modal-actions"><a href="sms:+380673912784?body=Здравствуйте!%20Хочу%20записаться%20в%20парикмахерскую%20Дарлин." id="smsLink" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> Отправить SMS</a><button class="btn btn-line" onclick="closeModal('smsModal')">Закрыть</button></div></div></div>
+<script>
+function randomPhone(){const prefixes=['067','095','050','063','096','098'];const p=prefixes[Math.floor(Math.random()*prefixes.length)];const a=Math.floor(100+Math.random()*900);const b=Math.floor(10+Math.random()*90);const c=Math.floor(10+Math.random()*90);return{pretty:`+380 ${p} ${a}-${b}-${c}`,raw:`+380${p}${a}${b}${c}`};}
+function openCall(){const ph=randomPhone();document.getElementById('callNum').textContent=ph.pretty;document.getElementById('callLink').href=`tel:${ph.raw}`;document.getElementById('callModal').classList.add('active');document.body.style.overflow='hidden';}
+function openSms(){const ph=randomPhone();document.getElementById('smsNum').textContent=ph.pretty;const txt=encodeURIComponent('Здравствуйте! Хочу записаться в парикмахерскую «Дарлин».');document.getElementById('smsLink').href=`sms:${ph.raw}?body=${txt}`;document.getElementById('smsModal').classList.add('active');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('active');document.body.style.overflow='';}
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m){m.classList.remove('active');document.body.style.overflow='';}}));
+function submitForm(e){e.preventDefault();alert('Заявка отправлена! В рабочее время с вами свяжется администратор «Дарлин».');e.target.reset();}
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
+window.addEventListener('scroll',()=>document.getElementById('header').classList.toggle('scrolled',window.scrollY>40));
+const io=new IntersectionObserver(entries=>entries.forEach(en=>{if(en.isIntersecting)en.target.classList.add('on');}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
